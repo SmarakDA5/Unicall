@@ -1,0 +1,12 @@
+[package]
+name = "unicall-core"
+version = "1.0.0"
+edition = "2021"
+description = "T9 smart matching, phone normalization, fuzzy contact search, and duration formatting for Unicall."
+
+[lib]
+name = "unicall_core"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+jni = { version = "0.21.1", default-features = false }
